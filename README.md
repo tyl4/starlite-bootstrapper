@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="release/README.md"><img src="docs/download.svg" alt="Download Starlite" height="50"></a>
+  <a href="https://github.com/tyl4/starlite-bootstrapper/releases/latest"><img src="docs/download.svg" alt="Download Starlite" height="50"></a>
 </p>
 
 <p align="center">

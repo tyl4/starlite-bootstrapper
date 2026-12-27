@@ -48,4 +48,3 @@ open("docs/banner.svg", "w").write("\n".join(o))
 def button(file, label, w):
     open(file, "w").write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 56" width="{w}" height="56" role="img" aria-label="{label}"><rect width="{w}" height="56" rx="11" fill="#c9dbff"/><rect x=".5" y=".5" width="{w - 1}" height="55" rx="10.5" fill="none" stroke="#7d93bd"/>{text(label, w / 2, 34.5, 18.5, 600, "#0a1020", "middle")}</svg>')
 button("docs/download.svg", "Download Starlite", 236)
-button("docs/download-zip.svg", "Download the .zip file", 262)
